@@ -31,7 +31,7 @@ const Header: React.FC<HeaderProps> = ({ title, username, toggleSidebar, isMobil
 
 
         <div className="flex items-center space-x-2">
-          <div className="w-8 h-8  bg-sky-600 text-white rounded-full flex items-center justify-center">
+          <div className="w-8 h-8  bg-sky-white rounded-full flex items-center justify-center">
             B
           </div>
           <span className="text-gray-700">{username}</span>
